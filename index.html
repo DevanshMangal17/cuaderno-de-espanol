@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cuaderno de español</title>
+<link rel="icon" href="icon.svg">
+<meta name="description" content="A beginner Spanish course with an 18-step roadmap, seven units and 50 word sets. Follow the steps through grammar, readings, checked exercises and vocabulary, or study any set with flashcards, tests, audio and four games. People can add their own sets, cards and notes. Pink papel picado banners and a winding trail, in light or dark. Similar to a flashcard app or language course workbook.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try { const m = localStorage.getItem("cuaderno-mode"); if (m) document.documentElement.dataset.mode = m; } catch { }</script>
+</head>
+<body>
+<header class="top">
+  <button class="ic" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="side"></button>
+  <a class="brand" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="var(--gold)" d="M3 4h26v20l-3.7 4-3-4-3 4L16 24l-3.300 4-3-4-3 4L3 24z"/><path fill="var(--pink)" d="M16 8l3 5 5 2-5 2-3 5-3-5-5-2 5-2z"/></svg><span>Cuaderno</span></a>
+  <form class="search" id="searchForm" role="search"><span id="sIcon"></span><input id="q" type="search" placeholder="Search words in Spanish or English" aria-label="Search words" autocomplete="off"></form>
+  <a class="b p add" href="#edit-new" id="addBtn"><span>Add your own</span></a>
+  <span id="modeSlot"></span>
+</header>
+<div class="shell">
+  <nav class="side" id="side" aria-label="Units"></nav>
+  <main id="view" tabindex="-1"><h1 class="boot">Cuaderno de español</h1></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+<script src="views.js"></script>
+<script src="modes.js"></script>
+<script src="games.js"></script>
+<script src="roadmap.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
