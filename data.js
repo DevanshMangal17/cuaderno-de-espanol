@@ -1,5 +1,5 @@
 // Course content. One card per line:  Spanish | English | picture | note
-// A note starting with "was:" records the wording on the class page before a spelling fix.
+// A note starting with "was:" records the wording in the original set before a spelling fix.
 const UNITS = [
   { n: 1, name: 'Hola Español', sets: ['profesiones', 'dato-personal', 'preguntas', 'ser', 'saludos', 'paises', 'colores', 'estaciones', 'meses', 'dias', 'adjetivos', 'ser-frases'] },
   { n: 2, name: 'Al aeropuerto y en la ciudad', sets: ['estaciones', 'transporte', 'lugares', 'senales', 'aeropuerto'] },
@@ -155,7 +155,7 @@ marrón | brown | 🟫
 gris | grey | 🐘
 naranja | orange | 🟧
 violeta/morado | violet/purple | 🟪
-verde | green | 🟩 | tip: This card is blank on the class page. Green was the missing colour, so it is filled in here.`],
+verde | green | 🟩 | tip: This card was blank in the original set. Green was the missing colour, so it is filled in here.`],
 'estaciones': ['Las estaciones', 'Seasons', `
 El verano | Summer | ☀️
 El invierno | Winter | ❄️

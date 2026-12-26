@@ -11,9 +11,12 @@ function route() {
   else if (h === 'mine') vMine();
   else if (h === 'roadmap') vRoad();
   else if (h === 'lectures') vLectures();
-  else if (/^step-([1-9]|1[0-8])$/.test(h)) { vStep(+m[2]); cur = 'roadmap'; }
+  else if (h === 'plan') vPlan();
+  else if (h === 'exam') vExam();
+  else if (h === 'memories') vMem();
+  else if (/^step-\d+$/.test(h) && STEPS[m[2] - 1]) { vStep(+m[2]); cur = 'roadmap'; }
   else if (h === 'starred' || h === 'all') vSet(h);
-  else if (m?.[1] === 'set') { vSet(m[2]); const u = UNITS.find(u => u.sets.includes(m[2]) || u.n === SETS[m[2]]?.unit); cur = u ? 'unit-' + u.n : m[2].startsWith('l-') ? 'lectures' : 'mine'; }
+  else if (m?.[1] === 'set') { vSet(m[2]); const u = UNITS.find(u => u.sets.includes(m[2]) || u.n === SETS[m[2]]?.unit); cur = u ? 'unit-' + u.n : m[2].startsWith('l-') ? 'lectures' : m[2].startsWith('p-') ? 'roadmap' : 'mine'; }
   else if (m?.[1] === 'edit') { vEdit(m[2]); cur = 'mine'; }
   else if (m?.[1] === 'note') { vNote(m[2]); cur = 'mine'; }
   else { vHome(); cur = 'home'; }
@@ -45,3 +48,4 @@ $('#searchForm').onsubmit = e => e.preventDefault();
 build();
 const boot = () => { route(); connect(); (async () => { try { tts = await window.claude?.use?.('tts') || null; } catch { } })(); };
 boot();
+memConnect();

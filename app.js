@@ -91,7 +91,8 @@ const allCards = () => Object.values(SETS).flatMap(s => s.cards);
 function getSet(id) {
   if (id === 'starred') return { id, title: 'Starred words', en: 'Everything you starred', cards: allCards().filter(c => starred(c.k)), mix: true };
   if (id === 'all') return { id, title: 'The whole course', en: 'Every card in every unit', cards: allCards(), mix: true };
-  if (id === 'lectures') return { id, title: 'All lecture words', en: 'Every word set from the class PDFs', cards: Object.values(SETS).filter(s => s.id.startsWith('l-')).flatMap(s => s.cards), mix: true };
+  if (id === 'course') return { id, title: 'All roadmap words', en: 'Every word set in the roadmap', cards: [...new Set(STEPS.flatMap(s => s.words))].flatMap(w => SETS[w].cards), mix: true };
+  if (id === 'lectures') return { id, title: 'All lecture words', en: 'Every word set from the lecture PDFs', cards: Object.values(SETS).filter(s => s.id.startsWith('l-')).flatMap(s => s.cards), mix: true };
   const st = /^step-(\d+)$/.exec(id); if (st && STEPS[st[1] - 1]) return { id, title: `Step ${st[1]}: ${STEPS[st[1] - 1].t}`, en: 'Words for this step', cards: STEPS[st[1] - 1].words.flatMap(w => SETS[w].cards), mix: true };
   const m = /^unit-(\d)$/.exec(id); if (m && UNITS[m[1] - 1]) return { id, title: `Unit ${m[1]}: ${UNITS[m[1] - 1].name}`, en: 'All sets in this unit', cards: unitSets(+m[1]).flatMap(s => s.cards), mix: true };
   return SETS[id];

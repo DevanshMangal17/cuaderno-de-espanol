@@ -817,7 +817,7 @@ Mis abuelos no ___ alcohol. (tomar) | toman` }, { id: 'c', type: 'tr', title: 'T
 You speak Hindi and Marathi. | {[Tú] hablas/[Usted] habla} hindi y {marathi/maratí}
 You all study Spanish. | {[Vosotros] estudiáis/[Ustedes] estudian} español
 They dance in the school. | [{Ellos/Ellas}] bailan en la escuela
-On Sundays, my teacher works at SPJIMR. | Los domingos, mi {profesor/profesora} trabaja en SPJIMR
+On Sundays, my teacher works at the school. | Los domingos, mi {profesor/profesora} trabaja en la escuela
 We sing in Spanish class. | [Nosotros] cantamos en [la] clase de español
 I buy paintings for my new house. | [Yo] compro {pinturas/cuadros} para mi {casa nueva/nueva casa}
 My wife cooks delicious food. | Mi {esposa/mujer} cocina comida {deliciosa/rica}
@@ -877,7 +877,7 @@ ella ___ mucho. (viajar) | viaja
 vosotros ___ la puerta. (abrir) | abrís` }], extra: ['transporte'], links: [['https://studyspanish.com/verbs/random-quiz/juster', '-ER verb quiz on StudySpanish'], ['https://studyspanish.com/verbs/random-quiz/justir', '-IR verb quiz on StudySpanish']], fix: ['The "Test yourself" tables label rows as past and future, but the lesson only covers the present, so all rows use the present here.', 'Left out: "Yo ___ (ocurrir)", because ocurrir is only used for events, and cerrar, which is irregular (cierra).'] },
 { n: 14, t: 'Say what is happening now', es: 'El presente continuo', can: 'say I am working, we are eating', need: [9, 13], src: [['verb', '16-17, 24']],
   learn: [
-    { h: 'Estar + -ando or -iendo', p: 'You know estar from step 9. Add the -ing form and you can say what is going on this very moment.', t: { head: ['Verb type', 'Change', 'Example', 'English'], es: 2, rows: [['-AR', '-ar becomes -ando', 'hablar, hablando', 'speaking'], ['-ER and -IR', '-er, -ir become -iendo', 'comer, comiendo', 'eating']] } },
+    { h: 'Estar + -ando or -iendo', p: 'You already know estar. Add the -ing form and you can say what is going on this very moment.', t: { head: ['Verb type', 'Change', 'Example', 'English'], es: 2, rows: [['-AR', '-ar becomes -ando', 'hablar, hablando', 'speaking'], ['-ER and -IR', '-er, -ir become -iendo', 'comer, comiendo', 'eating']] } },
     { h: 'Only estar changes', ex: [['Estoy trabajando.', 'I am working.'], ['Estás trabajando.', 'You are working.'], ['Está comiendo.', 'He is eating, she is eating.'], ['Estamos comiendo.', 'We are eating.'], ['Estáis comiendo.', 'You all are eating.']] },
     { h: 'A look ahead: plans', p: 'The conversation below uses ir a + verb for plans. You only need to recognise it for now.', ex: [['Voy a viajar a Alemania.', 'I am going to travel to Germany.']] }],
   words: ['l-ger'],
