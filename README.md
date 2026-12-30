@@ -40,7 +40,7 @@ There is a light and a dark theme. Progress is saved in your own browser. Audio 
 ## Add a photo or video
 
 1. Upload the file to the `img` folder.
-2. Add one line to `memories.js`, copying the one that is there. `kind` is `photo`, `video` or `link`. `on` can name a page to show it on too, such as `unit-3`.
+2. Add one line to `memories.js`, copying one that is there. `kind` is `photo`, `video` or `link`. `on` can name a page to show it on too, such as `unit-3`.
 
 Please add only pictures that everyone in them is happy to share.
 
